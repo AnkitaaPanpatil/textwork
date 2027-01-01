@@ -1,0 +1,6 @@
+{
+  "name": "Textwork",
+  "description": "A focused text manipulation workbench for transforming, chaining, and comparing text.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
