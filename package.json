@@ -1,6 +1,7 @@
 {
   "name": "textwork",
   "private": true,
+  "homepage": "https://ankitaapanpatil.github.io/textwork/",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
