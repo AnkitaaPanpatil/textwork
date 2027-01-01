@@ -31,9 +31,11 @@ Textwork turns repetitive text cleanup into a fast, visual workflow. Edit once, 
 - **Import and export** with text download support
 - **Dark mode** and responsive editor layouts
 
-## Interface
+## Picture
 
-Textwork combines a streamlined editor, operation sidebar, parameter controls, pipeline builder, history drawer, and split comparison view in one workspace.
+<p align="center">
+  <img src="docs/textwork-preview.png" alt="Textwork text manipulation workspace" width="100%">
+</p>
 
 ## Tech Stack
 
